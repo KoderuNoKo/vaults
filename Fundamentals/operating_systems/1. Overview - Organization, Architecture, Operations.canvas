@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"e43844a6bca6bd2c","type":"group","x":-880,"y":60,"width":1069,"height":700,"color":"1","label":"Interrupts handling (36/1278)"},
+		{"id":"09acadcdb357bd6a","type":"text","text":"Main memory","x":-180,"y":-160,"width":160,"height":60},
+		{"id":"c4699b7fb67b958d","type":"text","text":"CPU(s)","x":-815,"y":-440,"width":110,"height":60},
+		{"id":"cd8ffa7877579a5b","type":"text","text":"controller:\n*raise an interrupt","x":-860,"y":120,"width":200,"height":60},
+		{"id":"ce696124fc6e64ec","type":"text","text":"Interrupts handle:\n\\*handler clears the interrupt by servicing the device\n- CPU reads the interrupt number as index\n- jumps to interrupt handler routine using index\n- starts execution at the address associated with that index\n","x":-860,"y":440,"width":520,"height":200},
+		{"id":"59dfd223e7be192c","type":"text","text":"CPU(s)\n\\*catches the interrupt\n\\*dispatches interrupt to handler","x":-300,"y":80,"width":360,"height":140},
+		{"id":"1e5ccaacf17d4bcd","type":"file","file":"Operating system/Images/Overview - Interrupt-driven IO cycle.png","x":-229,"y":340,"width":379,"height":400}
+	],
+	"edges":[
+		{"id":"1d2032efbda5f9c4","fromNode":"cd8ffa7877579a5b","fromSide":"right","toNode":"59dfd223e7be192c","toSide":"left","label":"interrupt_request_line"},
+		{"id":"8e7dc0c06553d8d9","fromNode":"59dfd223e7be192c","fromSide":"bottom","toNode":"ce696124fc6e64ec","toSide":"top"},
+		{"id":"7330492bfaeb39e9","fromNode":"c4699b7fb67b958d","fromSide":"bottom","toNode":"cd8ffa7877579a5b","toSide":"top","label":"bus"},
+		{"id":"c8a45c2803c7be59","fromNode":"cd8ffa7877579a5b","fromSide":"top","toNode":"09acadcdb357bd6a","toSide":"left","label":"bus"},
+		{"id":"ef542779c223d3d3","fromNode":"c4699b7fb67b958d","fromSide":"bottom","toNode":"09acadcdb357bd6a","toSide":"left"},
+		{"id":"154016f948a982f1","fromNode":"09acadcdb357bd6a","fromSide":"left","toNode":"c4699b7fb67b958d","toSide":"bottom","label":"bus"}
+	]
+}
